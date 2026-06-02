@@ -1,0 +1,7 @@
+transaction_id,customer_id,amount,type,transaction_date
+1,101,500,purchase,2024-01-10
+2,102,-200,refund,2024-01-10
+3,,300,purchase,2024-01-10
+4,103,abc,refund,2024-01-10
+5,104,800,transfer,2024-01-10
+6,105,950,purchase,2024-01-10

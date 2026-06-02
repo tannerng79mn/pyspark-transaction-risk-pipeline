@@ -1,0 +1,6 @@
+customer_id,customer_name,city,account_type
+101,Alice Johnson,Minneapolis,premium
+102,Bob Smith,Chicago,standard
+103,Carol White,Denver,standard
+104,David Brown,Seattle,premium
+105,Eve Davis,Boston,standard
